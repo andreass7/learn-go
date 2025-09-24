@@ -1,0 +1,4 @@
+github.com/andreass7/say-hello-go v1.0.0 h1:b2hZ6X/kKGFtpyLKADytuNB61vRh7TGz94YIdInzh2Q=
+github.com/andreass7/say-hello-go v1.0.0/go.mod h1:F89+Dyaer5VNIlhDQlsEf/sOUFh7QmGMh0XK56NNK7M=
+github.com/andreass7/say-hello-go/v2 v2.0.0 h1:QdZ/LGxhfT/7xQT4RltmtO+Uis0u754d3xNTySAQVpc=
+github.com/andreass7/say-hello-go/v2 v2.0.0/go.mod h1:4dEqx9GMEOADsg2JYqLzFSVkLfLCFA8JllapfZ2PqLY=
